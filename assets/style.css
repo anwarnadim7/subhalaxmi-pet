@@ -10,6 +10,7 @@
   --ink:#16301f; --muted:#4f6355; --line:#d9e6dc; --line-2:#b7cdbb;
   --bg:#f3f8f3; --soft:#e8f3ea; --soft-2:#eaf6ec; --white:#fff;
   --amber:#7c9a12; --danger:#b42318; --success:#02600f;
+  --footer-bg:#032b14; /* footer only: darker step of --navy toward the logo's near-black green, separates footer from CTA band */
   --radius:18px; --radius-sm:12px;
   --shadow:0 18px 45px rgba(5,59,28,.12);
   --shadow-sm:0 8px 24px rgba(5,59,28,.08);
@@ -263,7 +264,7 @@ p{margin:0 0 16px}
 .map-links{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:17px 20px;border-top:1px solid var(--line)}
 
 /* Footer */
-.site-footer{background:var(--navy);color:#c4e3cb;padding:66px 0 0;margin-top:0}
+.site-footer{background:var(--footer-bg);color:#c4e3cb;padding:66px 0 0;margin-top:0}
 .footer-grid{display:grid;grid-template-columns:1.35fr .75fr .9fr 1.1fr;gap:42px;padding-bottom:46px}
 .site-footer h3{color:#fff;font-size:1rem;letter-spacing:.04em;text-transform:uppercase}
 .site-footer a{color:#e2f2e4;text-decoration:none}
