@@ -285,3 +285,31 @@ p{margin:0 0 16px}
   .site-header,.topbar,.whatsapp-float,.toast,.cta-band{display:none!important}
   .section{padding:34px 0}
 }
+
+/* Refinement 14 Dec 2026: catalogue clear, compatibility matcher,
+   basket variants/summary, About facility placeholders */
+.clear-filters{min-height:44px;padding:9px 16px;border-radius:99px;border:1px dashed var(--line-2);background:#fff;color:var(--navy);font-weight:800}
+.clear-filters:hover{border-color:var(--danger);color:var(--danger)}
+.clear-filters[hidden]{display:none}
+.compat-matcher{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.compat-sizes{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 8px}
+.compat-status{color:var(--muted);font-weight:700;margin:10px 0 20px}
+.compat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.compat-card[hidden]{display:none}
+.variant-select{min-height:44px;border:1px solid var(--line-2);border-radius:10px;padding:8px;background:#fff;font-size:16px}
+.basket-summary{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:15px 17px;margin:18px 0;color:var(--ink)}
+.basket-summary[hidden]{display:none}
+.basket-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.facility-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.facility-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.facility-media{position:relative}
+.facility-media img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:saturate(.82)}
+.placeholder-badge{position:absolute;left:14px;top:14px;background:rgba(8,47,77,.92);color:#fff;font-size:.74rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:6px 12px}
+.facility-body{padding:22px}
+.facility-body p{color:var(--muted);margin:0}
+@media(max-width:880px){.compat-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+  .compat-grid,.facility-grid{grid-template-columns:1fr}
+  .compat-matcher{padding:22px 18px}
+  .basket-controls{flex-wrap:wrap}
+}
