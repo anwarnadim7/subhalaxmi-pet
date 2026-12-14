@@ -368,7 +368,7 @@
             }).join('') + '</select>';
         }
         return '<article class="basket-item">' +
-          '<img src="' + escapeHtml(product.img) + '" alt="' + escapeHtml(product.alt) + '" width="1000" height="750" loading="lazy">' +
+          '<img src="' + escapeHtml(product.img + '?v=3') + '" alt="' + escapeHtml(product.alt) + '" width="1000" height="750" loading="lazy">' +
           '<div><h3><a href="/products/' + escapeHtml(product.slug) + '">' + escapeHtml(product.name) + '</a></h3>' +
           '<p>' + escapeHtml(categoryName(product.cat)) + ' · ' + escapeHtml(product.capacity) + '</p></div>' +
           '<div class="basket-controls">' + variantSelect +
